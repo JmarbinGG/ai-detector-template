@@ -1,0 +1,19 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.env
+*.pyc
+*.pyo
+
+# Next.js
+frontend/.next/
+frontend/node_modules/
+frontend/.env.local
+
+# ngrok
+tunnel/ngrok.yml
+# ^ keep example but gitignore the real one if you copy it
+
+# OS
+.DS_Store

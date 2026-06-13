@@ -1,0 +1,9 @@
+flask==3.0.3
+flask-cors==4.0.1
+python-dotenv==1.0.1
+transformers==4.44.2
+torch==2.4.0
+huggingface-hub==0.24.6
+requests==2.32.3
+pyngrok==7.2.0
+gunicorn==22.0.0
